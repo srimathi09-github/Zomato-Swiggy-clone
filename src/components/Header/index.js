@@ -33,7 +33,7 @@ class Header extends Component {
     const {match} = this.props
     const {path} = match
     return (
-      <ul className='header-menu-un-order-list-items'>
+      <ul className="header-menu-un-order-list-items">
         {headerLinksConstraint.map(eachMenu => (
           <li key={eachMenu.id}>
             <Link to={eachMenu.link}>
@@ -41,7 +41,7 @@ class Header extends Component {
                 className={`header-list-item-text ${
                   path === eachMenu.link ? 'active-header-css' : ''
                 }`}
-                type='button'
+                type="button"
               >
                 {eachMenu.text}
               </button>
@@ -52,8 +52,8 @@ class Header extends Component {
         <li>
           <button
             onClick={this.loggingOutUser}
-            className='logout-button-header'
-            type='button'
+            className="logout-button-header"
+            type="button"
           >
             Logout
           </button>
@@ -67,50 +67,50 @@ class Header extends Component {
 
     return (
       <>
-        <div className='complete-header-for-large'>
-          <Link to='/' className='text-Decoration-for-link'>
-            <button type='button' className='header-logo-image-container'>
+        <div className="complete-header-for-large">
+          <Link to="/" className="text-Decoration-for-link">
+            <button type="button" className="header-logo-image-container">
               <img
-                src='https://res.cloudinary.com/dqmmxqwiq/image/upload/v1679851948/Tasty%20Kitchen%20React%20mini%20Project/Frame_274_cgiuza.png'
-                alt='website logo'
+                src="https://res.cloudinary.com/dqmmxqwiq/image/upload/v1679851948/Tasty%20Kitchen%20React%20mini%20Project/Frame_274_cgiuza.png"
+                alt="website logo"
               />
-              <h1 className='tasty-kitchen-header-logo-text'>Tasty Kitchens</h1>
+              <h1 className="tasty-kitchen-header-logo-text">Tasty Kitchens</h1>
             </button>
           </Link>
-          <div className='menu-item-for-header'>
+          <div className="menu-item-for-header">
             {this.headerUnOrderListItemsAndButton()}
           </div>
         </div>
-        <div className='complete-header-for-mobile-device'>
-          <div className='header-menu-mobile-show'>
-            <Link to='/' className='text-Decoration-for-link'>
-              <div className='header-logo-image-container-mobile'>
+        <div className="complete-header-for-mobile-device">
+          <div className="header-menu-mobile-show">
+            <Link to="/" className="text-Decoration-for-link">
+              <div className="header-logo-image-container-mobile">
                 <img
-                  src='https://res.cloudinary.com/dqmmxqwiq/image/upload/v1679851948/Tasty%20Kitchen%20React%20mini%20Project/Frame_274_cgiuza.png'
-                  alt='logo'
+                  src="https://res.cloudinary.com/dqmmxqwiq/image/upload/v1679851948/Tasty%20Kitchen%20React%20mini%20Project/Frame_274_cgiuza.png"
+                  alt="logo"
                 />
-                <h1 className='tasty-kitchen-header-logo-text-mobile'>
+                <h1 className="tasty-kitchen-header-logo-text-mobile">
                   Tasty Kitchens
                 </h1>
               </div>
             </Link>
             <button
               onClick={this.toggleMobileMenuOpen}
-              className='mobile-menu-button'
-              type='button'
-              aria-label='button'
+              className="mobile-menu-button"
+              type="button"
+              aria-label="button"
             >
               <GiHamburgerMenu size={25} />
             </button>
           </div>
           {isShowMobileMenu ? (
-            <div className='hidden-part-mobile-menu'>
+            <div className="hidden-part-mobile-menu">
               {this.headerUnOrderListItemsAndButton()}
               <button
                 onClick={this.toggleMobileMenuClose}
-                className='mobile-menu-button'
-                type='button'
-                aria-label='button'
+                className="mobile-menu-button"
+                type="button"
+                aria-label="button"
               >
                 <AiFillCloseCircle size={25} />
               </button>
